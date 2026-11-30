@@ -1,7 +1,7 @@
 name = input("Enter your name: ")
 marks = int(input('Enter your marks: '))
 if marks>=35 and marks<=100:
-    if marks>=90 and marks<=100:
+    if marks>=90:
         print('Grade: A+')
     elif marks>=80:
         print('Grade: A')
@@ -15,7 +15,7 @@ if marks>=35 and marks<=100:
         print('Grade: E')
     print('Result: Pass')
 
-elif marks>=0 and marks<=35:
+elif marks>=0 and marks<=34:
     print('Grade: F')
     print("Result: Fail")
 
