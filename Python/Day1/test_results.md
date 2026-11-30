@@ -56,6 +56,7 @@
 ## Test Cases
 
 | Input | Expected Result | Actual Result | Test status |
+|---:|---|---|---|
 |2024| Leap year | Leap year | Pass |
 |2025| Not a leap year|	 Not a Leap year | Pass |
 |2000| Leap year| Leap year | Pass |
@@ -81,6 +82,7 @@
 **Test Cases**
 
 | Expression | Expected | Actual | Test status |
+|---:|---|---|---|
 |10 + 5	| 15 | 15 | Pass |
 |10 - 15 | -5 | -5| Pass |
 |5 * 4	| 20 |20 | Pass |
