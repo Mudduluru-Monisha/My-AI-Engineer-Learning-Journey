@@ -1,7 +1,13 @@
-words = list(map(str,input('enter the words: ').split()))
-list1 = []
+words = input("Enter the words: ").split()
 
-for i in range(len(words)):
-    for j in range(i+1,len(words)):
-        if sorted(words[i]) == sorted[words[j]]:
-            list1.append(words[i])
+groups = {}
+
+for word in words:
+    key = ''.join(sorted(word))
+
+    if key in groups:
+        groups[key].append(word)
+    else:
+        groups[key] = [word]
+
+print(list(groups.values()))

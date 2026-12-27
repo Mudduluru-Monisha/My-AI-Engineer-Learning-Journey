@@ -8,7 +8,7 @@ students = {
 grades = {}
 for name,grade in students.items():
     if grade in grades:
-        grades[grade] = grades[grade].extend(name) #messed up here
+        grades[grade].append(name)
     else:
         grades[grade] = [name]
 print(grades)

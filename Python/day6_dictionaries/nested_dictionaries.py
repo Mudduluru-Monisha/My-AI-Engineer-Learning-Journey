@@ -7,6 +7,7 @@ students = {
 report = {}
 
 for name,marks in students.items():
-    report[name] = {'total': sum(marks.values()), 'avg': ((sum(marks.values()))/len(marks))}
+    total = sum(marks.values())
+    report[name] = {'total': total, 'average': total/len(marks)}
 
 print(report)

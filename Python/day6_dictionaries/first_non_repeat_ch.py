@@ -12,3 +12,6 @@ for letter,count in freq.items():
     if count == 1:
         print(letter)
         break
+
+else:
+    print("No unique character")
